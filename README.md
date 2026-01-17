@@ -29,15 +29,9 @@ Advanced features such as payment processing or shipping are outside the scope o
 ## Design and Theme Planning
 
 ### Color Scheme
-<div style="display: flex; gap: 12px;">
-  <div style="width: 60px; height: 60px; background-color: #ee5b2b;"></div>
-  <div style="width: 60px; height: 60px; background-color: #f8f6f6;"></div>
-  <div style="width: 60px; height: 60px; background-color: #221510;"></div>
-</div>
-
-- Primary: #ee5b2b
-- Secondary: #f8f6f6
-- Accent: #221510
+- 🟧 **Primary – Orange Clay** `#ee5b2b`
+- ⚪ **Secondary – Soft White** `#f8f6f6`
+- ⚫ **Accent – Deep Brown** `#221510`
 
 
 ### Typography
