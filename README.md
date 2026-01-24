@@ -11,7 +11,6 @@ This project is being developed as a group assignment for a web development cour
 - Alexander Nelson
 
 
-
 ---
 
 ## Project Scope (MVP)
@@ -48,9 +47,33 @@ Accessibility and readability are prioritized, following WCAG 2.1 AA guidelines.
 
 ---
 
-## Brainstorming: User Stories and Work Items
+## Brainstorming: Work Items & Technical Tasks
 
-The following user stories and work items were identified during the initial planning and brainstorming session. These items will evolve as the project progresses.
+The following user stories describe the core functionality of the Handcrafted Haven MVP from the perspective of end users and sellers. These stories guide development and are tracked in the GitHub Project Board.
+
+Visitor & User
+
+As a visitor, I want to view a landing page that explains the purpose of the platform, so I can understand how it supports local artisans.
+As a visitor, I want to browse available handcrafted products, so I can discover items of interest.
+As a user, I want to create an account and log in, so I can interact with the platform.
+As a user, I want to leave reviews and ratings on products, so I can share my experience with others.
+
+Seller
+
+As a seller, I want to create a profile with my story and information, so users can learn more about me and my work.
+As a seller, I want to add products with images, descriptions, and prices, so I can showcase my handcrafted items.
+As a seller, I want to edit or remove my products, so I can keep my listings up to date.
+
+Product Browsing
+
+As a user, I want to view detailed information about a product, so I can make informed decisions.
+As a user, I want to filter products by category or price, so I can find items more easily.
+
+Experience & Accessibility
+
+As a user, I want the application to be responsive and accessible, so I can use it on any device.
+As a user, I want clear feedback and error messages, so I understand what actions are successful or need correction.
+
 
 1. **Set up project repository**
    - Create a public GitHub repository and configure basic project settings.
