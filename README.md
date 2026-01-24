@@ -126,3 +126,9 @@ As a user, I want clear feedback and error messages, so I understand what action
 - GitHub will be used for version control and collaboration.
 - GitHub Projects will be used to manage tasks.
 - Team members will work on individual branches and submit pull requests.
+
+## Landing Page
+
+![landingpage](https://github.com/user-attachments/assets/b6802dd5-1ac6-475a-b813-cfd087a998b9)
+
+
